@@ -1,1 +1,2 @@
-Welcome to the react-native wiki!
+https://github.com/kaizi2009/react-native/wiki/Home/_edit#
+https://github.cohttps://github.com/kaizi2009/react-native/wiki/Home/_edit#m/kaizi2009/react-native/wiki/Home/_edit#https://github.com/kaizi2009/react-native/wiki/Home/_edit#
